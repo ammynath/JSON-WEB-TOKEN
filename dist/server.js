@@ -13,9 +13,9 @@ const app = (0, express_1.default)();
 const PORT = process.env.PORT;
 app.use(express_1.default.json());
 (0, database_1.connectedDB)();
-app.use("/api", bookRouter_1.default);
-app.use("/api", userRouter_1.userRouter);
-app.use("/api", adminRouter_1.AdminRouter);
+app.use("/api/books", bookRouter_1.default);
+app.use("/api/users", userRouter_1.userRouter);
+app.use("/api/admins", adminRouter_1.AdminRouter);
 app.listen(PORT, () => {
     console.log(`Server is here on http://localhost:${PORT}`);
 });

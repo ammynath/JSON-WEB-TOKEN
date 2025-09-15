@@ -4,6 +4,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rimraf ./dist && tsc",
+    "start": "npm run build && node dist/server.js",
     "dev": "tsc && nodemon --exec ts-node src/server.ts"
   },
   "keywords": [],
@@ -19,6 +21,7 @@
     "@types/express": "^5.0.3",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^24.3.1",
+    "@types/rimraf": "^3.0.2",
     "argon2": "^0.44.0",
     "bcrypt": "^6.0.0",
     "dotenv": "^17.2.2",
@@ -26,6 +29,7 @@
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.18.1",
     "nodemon": "^3.1.10",
+    "rimraf": "^6.0.1",
     "ts-node": "^10.9.2"
   }
 }
