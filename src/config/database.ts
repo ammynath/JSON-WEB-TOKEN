@@ -22,4 +22,4 @@ export const connectedDB = async (): Promise<void> => {
     }
 }
 
-export default configDB
+export default connectedDB
